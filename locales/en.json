@@ -1,0 +1,94 @@
+{
+  "app": {
+    "title": "Cybersecurity Awareness Quiz",
+    "brand": "Cybersecurity Awareness Quiz",
+    "description": "Cybersecurity awareness quiz platform focused on phishing and social engineering."
+  },
+  "theme": {
+    "dark": "Dark Mode",
+    "light": "Light Mode"
+  },
+  "welcome": {
+    "title": "Phishing and Social Engineering Awareness Test",
+    "subtitle": "Test your readiness against phishing and social engineering risks.",
+    "languageLabel": "Language",
+    "nameLabel": "Your name (optional)",
+    "namePlaceholder": "Enter your name",
+    "start": "Start Quiz",
+    "continueAnonymous": "Continue Anonymously",
+    "resume": "Resume Saved Quiz",
+    "noSavedProgress": "No saved quiz progress found yet.",
+    "lastResultPrefix": "Last Result:"
+  },
+  "consent": {
+    "title": "Data Consent",
+    "body": "By continuing, you agree that your name (if provided), quiz answers, bookmarks, and score will be saved for your progress and research purposes.",
+    "agree": "I Agree",
+    "cancel": "Cancel"
+  },
+  "quiz": {
+    "title": "Cybersecurity Quiz",
+    "questionOf": "Question {current} of {total}",
+    "next": "Next",
+    "finish": "Finish Quiz",
+    "end": "End Quiz",
+    "bookmark": "Bookmark Question",
+    "unbookmark": "Remove Bookmark",
+    "bookmarked": "Bookmarked for later review",
+    "bookmarkCount": "{count} bookmarked",
+    "selectAnswer": "Please select an answer to continue.",
+    "savedProgress": "Progress saved automatically.",
+    "reviewAnswers": "Review Answers",
+    "reviewBookmarked": "Review Bookmarked Questions"
+  },
+  "endDialog": {
+    "title": "End Quiz Early?",
+    "body": "You can finish now and see your score based on answered questions.",
+    "end": "End Quiz",
+    "continue": "Continue Quiz"
+  },
+  "result": {
+    "title": "Quiz Results",
+    "subtitle": "Great effort! Here is your cybersecurity awareness summary.",
+    "name": "Name",
+    "score": "Score",
+    "level": "Awareness Level",
+    "recommendation": "Recommendation",
+    "restart": "Restart Quiz",
+    "review": "Review Answers",
+    "reviewBookmarked": "Review Bookmarked Questions"
+  },
+  "review": {
+    "title": "Review Answers",
+    "subtitle": "See the correct answer, your answer, and why it matters for each question.",
+    "correctAnswer": "Correct answer",
+    "yourAnswer": "Your answer",
+    "explanation": "Explanation",
+    "bookmarked": "Bookmarked",
+    "correct": "Correct",
+    "incorrect": "Incorrect",
+    "unanswered": "Unanswered",
+    "backToResults": "Back to Results",
+    "restart": "Restart Quiz",
+    "emptyBookmarks": "You have not bookmarked any questions yet."
+  },
+  "levels": {
+    "low": "Low Awareness",
+    "moderate": "Moderate Awareness",
+    "high": "High Awareness"
+  },
+  "explanations": {
+    "phishing": "This is the safest choice because it helps you verify the message before taking action. The correct answer is {answer}.",
+    "social_engineering": "This response avoids giving away credentials or access. The correct answer is {answer}.",
+    "email_security": "Verifying through a trusted second channel reduces the risk of a spoofed request. The correct answer is {answer}.",
+    "password_security": "Using unique passwords and a password manager limits the impact of a breach. The correct answer is {answer}.",
+    "mobile_security": "Suspicious links should be ignored and checked through official apps or websites. The correct answer is {answer}.",
+    "default": "The correct answer is {answer}."
+  },
+  "messages": {
+    "loading": "Loading quiz...",
+    "loadError": "Unable to load quiz data.",
+    "loadErrorHint": "If you opened this file directly, keep questions-data.js next to index.html or run a local server and refresh.",
+    "noProgress": "No saved quiz progress found yet."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "app": {
+    "title": "የሳይበር ደህንነት ግንዛቤ ፈተና",
+    "brand": "የሳይበር ደህንነት ግንዛቤ ፈተና",
+    "description": "በፊሺንግ እና በማህበራዊ መንገድ ጥቃት ላይ ያተኮረ የሳይበር ግንዛቤ ፈተና መድረክ።"
+  },
+  "theme": {
+    "dark": "ጨለማ ሞድ",
+    "light": "ብሩህ ሞድ"
+  },
+  "welcome": {
+    "title": "የፊሺንግ እና የማህበራዊ መንገድ ጥቃት ግንዛቤ ፈተና",
+    "subtitle": "ለፊሺንግ እና ለማህበራዊ መንገድ ጥቃቶች ዝግጁ መሆንህን ፈትሽ።",
+    "languageLabel": "ቋንቋ",
+    "nameLabel": "ስምህ (አማራጭ)",
+    "namePlaceholder": "ስምህን አስገባ",
+    "start": "ፈተናውን ጀምር",
+    "continueAnonymous": "ስም ሳይገባ ቀጥል",
+    "resume": "የተቀመጠውን ፈተና ቀጥል",
+    "noSavedProgress": "እስካሁን የተቀመጠ የፈተና እድገት አልተገኘም።",
+    "lastResultPrefix": "የመጨረሻ ውጤት:"
+  },
+  "consent": {
+    "title": "የውሂብ ፈቃድ",
+    "body": "በመቀጠልህ ስምህ (ካስገባህ)፣ የፈተና መልሶች፣ የተለዩ ምልክቶች እና ውጤት ለእድገትህ እና ለምርምር ይቀመጣሉ ብለህ ተስማምተሃል።",
+    "agree": "ተስማምቻለሁ",
+    "cancel": "ሰርዝ"
+  },
+  "quiz": {
+    "title": "የሳይበር ደህንነት ፈተና",
+    "questionOf": "ጥያቄ {current} ከ {total}",
+    "next": "ቀጣይ",
+    "finish": "ፈተናውን ጨርስ",
+    "end": "ፈተናን አቁም",
+    "bookmark": "ጥያቄውን አስቀምጥ",
+    "unbookmark": "ምልክቱን አስወግድ",
+    "bookmarked": "ለኋላ ማየት ተቀምጧል",
+    "bookmarkCount": "{count} ጥያቄዎች ተቀምጠዋል",
+    "selectAnswer": "እባክህ ለመቀጠል መልስ ምረጥ።",
+    "savedProgress": "እድገትህ በራስ-ሰር ተቀምጧል።",
+    "reviewAnswers": "መልሶችን አስተያየት",
+    "reviewBookmarked": "የተቀመጡ ጥያቄዎችን አስተያየት"
+  },
+  "endDialog": {
+    "title": "ፈተናውን ቀድሞ ትጨርስ?",
+    "body": "አሁን ትጨርስ እና በተመለሱት ጥያቄዎች ላይ የተመሠረተ ውጤትህን ታያለህ።",
+    "end": "ፈተናውን ጨርስ",
+    "continue": "ፈተናውን ቀጥል"
+  },
+  "result": {
+    "title": "የፈተና ውጤት",
+    "subtitle": "ጥሩ ጥረት! ይህ የሳይበር ግንዛቤህ ማጠቃለያ ነው።",
+    "name": "ስም",
+    "score": "ውጤት",
+    "level": "የግንዛቤ ደረጃ",
+    "recommendation": "ምክር",
+    "restart": "ፈተናውን እንደገና ጀምር",
+    "review": "መልሶችን አስተያየት",
+    "reviewBookmarked": "የተቀመጡ ጥያቄዎችን አስተያየት"
+  },
+  "review": {
+    "title": "መልሶችን አስተያየት",
+    "subtitle": "ለእያንዳንዱ ጥያቄ ትክክለኛውን መልስ፣ የራስህን መልስ እና የሚጠቅመውን ምክንያት ተመልከት።",
+    "correctAnswer": "ትክክለኛ መልስ",
+    "yourAnswer": "የራስህ መልስ",
+    "explanation": "ማብራሪያ",
+    "bookmarked": "ተቀምጧል",
+    "correct": "ትክክል",
+    "incorrect": "ስህተት",
+    "unanswered": "መልስ አልተሰጠም",
+    "backToResults": "ወደ ውጤት ተመለስ",
+    "restart": "ፈተናውን እንደገና ጀምር",
+    "emptyBookmarks": "እስካሁን ምንም ጥያቄ አልተቀመጠም።"
+  },
+  "levels": {
+    "low": "ዝቅተኛ ግንዛቤ",
+    "moderate": "መካከለኛ ግንዛቤ",
+    "high": "ከፍተኛ ግንዛቤ"
+  },
+  "explanations": {
+    "phishing": "ይህ በጥቂቱ እርምጃ ከመውሰድህ በፊት መልዕክቱን ለማረጋገጥ የሚረዳ ደህንነታዊ ምርጫ ነው። ትክክለኛው መልስ {answer} ነው።",
+    "social_engineering": "ይህ ምላሽ ምስጢራዊ መረጃ ወይም መዳረሻ እንዳትሰጥ ይረዳል። ትክክለኛው መልስ {answer} ነው።",
+    "email_security": "በታመነ ሁለተኛ ቻናል ማረጋገጥ የተጭኗ ጥያቄ አደጋን ይቀንሳል። ትክክለኛው መልስ {answer} ነው።",
+    "password_security": "ልዩ ልዩ የይለፍ ቃሎች እና ፓስወርድ ማኔጀር መጠቀም የጥሰት ተፅዕኖን ይቀንሳል። ትክክለኛው መልስ {answer} ነው።",
+    "mobile_security": "አጠራጣሪ ሊንኮች መተው እና በኦፊሴላዊ መተግበሪያ ወይም ድረ-ገጽ ማረጋገጥ ይጠበቃል። ትክክለኛው መልስ {answer} ነው።",
+    "default": "ትክክለኛው መልስ {answer} ነው።"
+  },
+  "messages": {
+    "loading": "ፈተናው እየተጫነ ነው...",
+    "loadError": "የፈተና ውሂብ መጫን አልተቻለም።",
+    "loadErrorHint": "ይህን ፋይል በቀጥታ ከከፈትህ questions-data.js ከ index.html ጋር አንድ ፎልደር ውስጥ እንዳለ ያረጋግጥ ወይም የአካባቢ ሰርቨር አስኪድና እንደገና አድስ።",
+    "noProgress": "እስካሁን የተቀመጠ የፈተና እድገት አልተገኘም።"
+  }
+}

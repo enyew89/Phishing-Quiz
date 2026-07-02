@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cybersecurity Awareness Quiz</title>
+    <meta name="description" content="Cybersecurity awareness quiz platform focused on phishing and social engineering." />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="top-bar" aria-label="App header">
+        <h1 class="brand">Cybersecurity Awareness Quiz</h1>
+        <button id="theme-toggle" class="button button-secondary" type="button" aria-label="Toggle dark mode">
+           Dark Mode
+        </button>
+      </header>
+
+      <main id="app" class="app-main" aria-live="polite"></main>
+    </div>
+
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+    <script src="./js/utils/i18n.js"></script>
+    <script src="./questions-data.js"></script>
+    <script src="./app-file.js"></script>
+  </body>
+</html>
